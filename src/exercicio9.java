@@ -5,11 +5,15 @@ public class exercicio9 {
         if (senha.length() >= 8){
             criterios++;
         }
+        // ".*[A-Z].*" - OK
+        // ".*[a-z].*" - OK
+        // ".*[0-9].*" -> digitos
+        // ".*[!@#$%&].*" -> caracteres especiais
         if (senha.matches(".*[A-Z].*")) {
             criterios++;
         }
         if (senha.matches(".*[a-z].*")){
-
+            criterios++;
         }
         if (senha.matches(".*[!@#$%^&*(),.?1326:{}|<>].*]")) {
             criterios++;
